@@ -6,7 +6,7 @@
 
 **EXEMPLOS**
 
-```
+```sql
 
 -- CRIAÇÃO DE TABELA
 CREATE TABLE XXXXXX
